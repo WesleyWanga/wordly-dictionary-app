@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WORDLY DICTIONARY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>WORDLY</h1>
+
+    <!-- Search Form -->
+    <form id="search-form">
+      <input 
+        type="text" 
+        id="word-input" 
+        placeholder="Enter a word..." 
+        aria-label="Search word"
+      >
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Error Message --> 
+    <p id="error-message"></p>
+
+     <!-- Results Section --> 
+    <div id="result">
+      <h2 id="word-title"></h2>
+      <p id="phonetic"></p>
+      <p id="definition"></p>
+      <p id="example"></p>
+      <p id="synonyms"></p> 
+      <p class="placeholder">Search for a word to see results...</p>
+      </div>
+      <div class="audio-section">
+      <audio id="audio" controls>
+        <source src="" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
+

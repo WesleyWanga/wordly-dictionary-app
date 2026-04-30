@@ -1,0 +1,49 @@
+*{
+    font-family: "Archivo Black", sans-serif;
+    background-color:wheat;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background:wheat;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: bisque;
+  border-radius: 10px;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+  color: black;
+}
+
+.div {
+color: black;
+}
+button:hover {
+  background: maroon;
+  color: grey;
+}
+
+#error-message {
+  color: red;
+}
+
+#result {
+  text-align: left;
+}
